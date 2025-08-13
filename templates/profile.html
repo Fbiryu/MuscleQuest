@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>プロフィール</h1>
+<form method="post">
+    <label>目標: <input type="text" name="goal"></label><br>
+    <label>ステータス: <input type="text" name="status"></label><br>
+    <button type="submit">更新</button>
+</form>
+<p>目標: {{ profile.goal }}</p>
+<p>ステータス: {{ profile.status }}</p>
+{% endblock %}

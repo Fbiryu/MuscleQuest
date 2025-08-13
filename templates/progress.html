@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>進捗</h1>
+<ul>
+    {% for entry in entries %}
+    <li>{{ entry.date }}: {{ entry.part }} - {{ entry.weight }}kg x {{ entry.reps }}回</li>
+    {% endfor %}
+</ul>
+{% endblock %}
